@@ -1,0 +1,62 @@
+<html>
+<head>
+<style>
+body{
+background:linear-gradient(to right,#4facfe,#00f2fe);
+font-family:Arial;
+}
+.container{
+width:500px;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:50px;
+border-radius:15px;
+}
+button{
+background:#007bff;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Patient Details</h1>
+
+<img src="/static/images/patient.jpg" width="100%">
+
+<form action="/page2" method="post">
+
+    Age:
+    <input type="number" name="age" placeholder="Age"><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="0"> Male
+    <input type="radio" name="gender" value="1"> Female
+    <br><br>
+
+    BMI:
+    <input type="number" step="any" name="bmi" placeholder="BMI"><br><br>
+
+    Smoking:
+    <input type="radio" name="smoking" value="0"> No
+    <input type="radio" name="smoking" value="1"> Yes
+    <br><br>
+
+    Alcohol Consumption:
+    <input type="radio" name="Alcohol Consumption:" value="0"> No
+    <input type="radio" name="Alcohol Consumption:" value="1"> Yes
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+
+
+<button>Next</button>
+</form>
+</div>
+</body>
+</html>
