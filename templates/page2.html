@@ -1,19 +1,106 @@
+<!DOCTYPE html>
 <html>
-<body style="background:#f8f9fa">
-<div style="width:500px;margin:auto;background:white;padding:30px;margin-top:50px;border-radius:15px">
+<head>
+<title>Medical History</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f8f9fa;
+}
+
+.container{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:50px;
+    border-radius:15px;
+    box-shadow:0 0 10px lightgray;
+}
+
+h1{
+    text-align:center;
+}
+
+input{
+    margin-top:5px;
+    width:100%;
+    padding:8px;
+}
+
+input[type=radio]{
+    width:auto;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    width:100%;
+    font-size:16px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
 <h1>Medical History</h1>
 
-<img src="/static/images/medical.jpg" width="100%">
-
 <form action="/page3" method="post">
-<input name="family" placeholder="Family History"><br><br>
-<input name="cardio" placeholder="Cardio Disease"><br><br>
-<input name="diabetes" placeholder="Diabetes"><br><br>
-<input name="headinjury" placeholder="Head Injury"><br><br>
-<input name="bp" placeholder="Blood Pressure"><br><br>
 
-<button>Next</button>
+    <label>Physical Activity</label><br>
+    <input type="number" step="any" name="physical" placeholder="Physical Activity" required>
+    <br><br>
+
+    <label>Diet Quality</label><br>
+    <input type="number" step="any" name="diet" placeholder="Diet Quality" required>
+    <br><br>
+
+    <label>Sleep Quality</label><br>
+    <input type="number" step="any" name="sleep" placeholder="Sleep Quality" required>
+    <br><br>
+
+    <label>Family History of Alzheimer's</label><br>
+    <input type="radio" name="family" value="0" required> No
+    <input type="radio" name="family" value="1"> Yes
+    <br><br>
+
+    <label>Cardiovascular Disease</label><br>
+    <input type="radio" name="cardio" value="0" required> No
+    <input type="radio" name="cardio" value="1"> Yes
+    <br><br>
+
+    <label>Diabetes</label><br>
+    <input type="radio" name="diabetes" value="0" required> No
+    <input type="radio" name="diabetes" value="1"> Yes
+    <br><br>
+
+    <label>Depression</label><br>
+    <input type="radio" name="depression" value="0" required> No
+    <input type="radio" name="depression" value="1"> Yes
+    <br><br>
+
+    <label>Head Injury</label><br>
+    <input type="radio" name="headinjury" value="0" required> No
+    <input type="radio" name="headinjury" value="1"> Yes
+    <br><br>
+
+    <label>Hypertension</label><br>
+    <input type="radio" name="hypertension" value="0" required> No
+    <input type="radio" name="hypertension" value="1"> Yes
+    <br><br>
+
+    <button type="submit">Next</button>
+
 </form>
+
 </div>
+
 </body>
 </html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+    font-family: Arial;
+}
+
+.container{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:50px;
+    border-radius:15px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    width:100%;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+
+input[type=radio]{
+    width:auto;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Cognitive Assessment</h1>
+
+<form action="/predict" method="post">
+
+    MMSE Score:<br>
+    <input type="number" step="any" name="mmse" placeholder="MMSE Score" required>
+    <br><br>
+
+    Functional Assessment:<br>
+    <input type="number" step="any" name="functional" placeholder="Functional Assessment" required>
+    <br><br>
+
+    Memory Complaints:<br>
+    <input type="radio" name="memory" value="0" required> No
+    <input type="radio" name="memory" value="1"> Yes
+    <br><br>
+
+    Behavioral Problems:<br>
+    <input type="radio" name="behaviour" value="0" required> No
+    <input type="radio" name="behaviour" value="1"> Yes
+    <br><br>
+
+    ADL Score:<br>
+    <input type="number" step="any" name="adl" placeholder="ADL Score" required>
+    <br><br>
+
+    Confusion:<br>
+    <input type="radio" name="confusion" value="0" required> No
+    <input type="radio" name="confusion" value="1"> Yes
+    <br><br>
+
+    Disorientation:<br>
+    <input type="radio" name="disorientation" value="0" required> No
+    <input type="radio" name="disorientation" value="1"> Yes
+    <br><br>
+
+    Personality Changes:<br>
+    <input type="radio" name="personality" value="0" required> No
+    <input type="radio" name="personality" value="1"> Yes
+    <br><br>
+
+    Difficulty Completing Tasks:<br>
+    <input type="radio" name="difficulty" value="0" required> No
+    <input type="radio" name="difficulty" value="1"> Yes
+    <br><br>
+
+    Forgetfulness:<br>
+    <input type="radio" name="forgetfulness" value="0" required> No
+    <input type="radio" name="forgetfulness" value="1"> Yes
+    <br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

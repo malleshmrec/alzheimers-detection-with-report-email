@@ -1,18 +1,79 @@
+<!DOCTYPE html>
 <html>
-<body style="background:#e3f2fd">
-<div style="width:500px;margin:auto;background:white;padding:30px;margin-top:50px;border-radius:15px">
-<h1>Cholesterol Check</h1>
+<head>
 
-<img src="/static/images/cholesterol.jpg" width="100%">
+<style>
 
-<form action="/predict" method="post">
-<input name="total" placeholder="Total Cholesterol"><br><br>
-<input name="ldl" placeholder="LDL"><br><br>
-<input name="hdl" placeholder="HDL"><br><br>
-<input name="trig" placeholder="Triglycerides"><br><br>
+body{
+    font-family: Arial;
+}
 
-<button>Predict</button>
+.container{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:50px;
+    border-radius:15px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    width:100%;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Clinical Measurements</h1>
+
+<form action="/page4" method="post">
+
+    Systolic Blood Pressure:<br>
+    <input type="number" step="any" name="systolic" placeholder="Systolic BP" required>
+    <br><br>
+
+    Diastolic Blood Pressure:<br>
+    <input type="number" step="any" name="diastolic" placeholder="Diastolic BP" required>
+    <br><br>
+
+    Cholesterol Total:<br>
+    <input type="number" step="any" name="total" placeholder="Total Cholesterol" required>
+    <br><br>
+
+    Cholesterol LDL:<br>
+    <input type="number" step="any" name="ldl" placeholder="LDL" required>
+    <br><br>
+
+    Cholesterol HDL:<br>
+    <input type="number" step="any" name="hdl" placeholder="HDL" required>
+    <br><br>
+
+    Cholesterol Triglycerides:<br>
+    <input type="number" step="any" name="trig" placeholder="Triglycerides" required>
+    <br><br>
+
+    <button type="submit">Next</button>
+
 </form>
+
 </div>
+
 </body>
 </html>

@@ -1,8 +1,66 @@
+<!DOCTYPE html>
 <html>
-<body style="background:#d4edda">
-<div style="width:500px;margin:auto;text-align:center;background:white;padding:50px;margin-top:100px;border-radius:20px">
+<head>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#d4edda;
+}
+
+.container{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    margin-top:100px;
+    border-radius:15px;
+    text-align:center;
+}
+
+h1{
+    color:#007bff;
+}
+
+h2{
+    color:#28a745;
+}
+
+h3{
+    color:#dc3545;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
 <h1>Prediction Result</h1>
+
 <h2>{{result}}</h2>
+
+<h3>Probability : {{probability}} %</h3>
+
+<br>
+
+<a href="/">
+    <button>Predict Another Patient</button>
+</a>
+
 </div>
+
 </body>
 </html>
